@@ -35,7 +35,7 @@ Restrições encontradas:
 
 ## Planejamento dos cenários
 
-Dos 14 cenários levantados, 10 foram automatizados (CT01–CT10) e 4 ficam fora da automação por gerarem dados reais ou dependerem de reCAPTCHA e serviços externos.
+Dos 13 cenários levantados, 10 foram automatizados (CT01–CT10) e 3 ficam fora da automação por gerarem dados reais ou dependerem de reCAPTCHA e serviços externos.
 
 | ID | Funcionalidade | Objetivo | Resultado esperado | Prioridade | Automatizar? | Justificativa | Responsável |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -51,8 +51,7 @@ Dos 14 cenários levantados, 10 foram automatizados (CT01–CT10) e 4 ficam fora
 | CT10 | Cadastro | Enviar cadastro vazio (teste negativo) | Erro de obrigatório nos 7 campos e permanência na página | Média | Sim | Validação feita no navegador: testa a regra sem criar conta | Vinícius |
 | CT11 | Login | Entrar com credenciais válidas e inválidas | Acesso à Minha Conta ou mensagem de erro | Alta | Não | Tela tem reCAPTCHA, que não deve ser burlado; exigiria conta real em produção | Dupla (manual) |
 | CT12 | Cadastro | Criar conta com dados válidos | Conta criada e redirecionamento para Minha Conta | Alta | Não | Cria cliente real a cada execução e exige CPF válido e único; não há como excluir depois | Dupla (manual) |
-| CT13 | Checkout | Finalizar compra | Pedido gerado com número e confirmação | Alta | Não | Gera pedido e cobrança reais; só em homologação com pagamento de teste | Dupla (manual) |
-| CT14 | Frete | Calcular frete por CEP no carrinho | Opções de entrega com prazo e valor | Média | Não | Depende de serviço externo de transportadoras; valores e prazos mudam | Dupla (manual) |
+| CT13 | Frete | Calcular frete por CEP no carrinho | Opções de entrega com prazo e valor | Média | Não | Depende de serviço externo de transportadoras; valores e prazos mudam | Dupla (manual) |
 
 Cada integrante ficou com 3 testes positivos e 2 negativos, atendendo ao mínimo de 2 de cada na suíte.
 
