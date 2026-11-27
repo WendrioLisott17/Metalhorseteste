@@ -1,0 +1,18 @@
+{
+  "name": "metalhorse-cypress",
+  "version": "1.0.0",
+  "description": "Suíte de testes automatizados E2E (Cypress + JavaScript) da loja Metal Horse",
+  "scripts": {
+    "cy:open": "cypress open",
+    "test": "cypress run",
+    "test:chrome": "cypress run --browser chrome",
+    "test:wendrio": "cypress run --spec \"cypress/e2e/busca.cy.js,cypress/e2e/catalogo.cy.js\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^16.2.1",
+    "cypress-mochawesome-reporter": "^3.8.2"
+  }
+}
