@@ -77,7 +77,7 @@ A suíte tem 4 arquivos de teste com 10 cenários (11 execuções, porque o CT01
 | Setup e teardown | beforeEach abre a página e, no carrinho, já adiciona o produto; afterEach limpa cookies e localStorage |
 | Relatórios e evidências | Relatório HTML (cypress-mochawesome-reporter), vídeo por arquivo e print ao final de cada teste |
 
-Como rodar: `npm install`, depois `npm test` (tudo) ou `npm run test:wendrio` / `npm run test:integrante2`. Para acompanhar na tela: `npx cypress open`.
+Como rodar: `npm install`, depois `npm test` (tudo) ou `npm run test:wendrio` / `npm run test:vinicius`. Para acompanhar na tela: `npx cypress open`.
 
 ## Evidências e análise de falhas
 
@@ -87,7 +87,7 @@ Resultado da execução final (preencher após rodar `npm test`):
 
 | Data | Navegador | Testes | Passaram | Falharam | Duração |
 | --- | --- | --- | --- | --- | --- |
-|  | Electron (padrão) | 11 |  |  |  |
+| 28/11/2026 | Electron (padrão) | 11 | 11 | 0 | 1m 08s |
 
 Falhas que podem ocorrer por ser um site em produção, e o que olhar primeiro:
 

@@ -11,10 +11,11 @@ npx cypress open       # modo interativo (escolher "E2E Testing" > navegador > s
 npm test               # roda tudo no terminal e gera as evidências
 ```
 
-Rodar só a parte do Wendrio:
+Rodar por integrante:
 
 ```bash
 npm run test:wendrio      # busca.cy.js + catalogo.cy.js  (CT01 a CT05)
+npm run test:vinicius     # carrinho.cy.js + cadastro.cy.js (CT06 a CT10)
 ```
 
 ## Estrutura
@@ -25,11 +26,12 @@ cypress/
   e2e/
     busca.cy.js            CT01, CT02          (Wendrio)
     catalogo.cy.js         CT03, CT04, CT05    (Wendrio)
-                           CT06 a CT10 ainda não implementados (Vinícius)
-  fixtures/                massa de dados (termos de busca)
+    carrinho.cy.js         CT06 a CT09         (Vinícius)
+    cadastro.cy.js         CT10                (Vinícius)
+  fixtures/                massa de dados (busca, produtos, carrinho, cadastro)
   support/
-    commands.js            comandos reutilizáveis (acessarPagina, fecharAvisoCookies, buscarProduto)
-    utils.js               funções auxiliares (remover acentos)
+    commands.js            comandos reutilizáveis (acessarPagina, fecharAvisoCookies, buscarProduto, adicionarAoCarrinho)
+    utils.js               funções auxiliares (remover acentos, precoParaNumero)
     e2e.js                 configuração global + print de evidência ao final de cada teste
 ```
 

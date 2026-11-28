@@ -14,3 +14,11 @@ Cypress.Commands.add('acessarPagina', (caminho) => {
 Cypress.Commands.add('buscarProduto', (termo) => {
   cy.get('#search').should('be.visible').clear().type(`${termo}{enter}`)
 })
+
+Cypress.Commands.add('adicionarAoCarrinho', (caminhoProduto) => {
+  cy.acessarPagina(caminhoProduto)
+  cy.get('#product-addtocart-button').should('be.visible').and('not.be.disabled').click()
+  cy.get('.message-success', { timeout: 15000 })
+    .should('be.visible')
+    .and('contain', 'Você adicionou')
+})

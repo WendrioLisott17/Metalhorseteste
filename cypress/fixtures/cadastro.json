@@ -1,0 +1,11 @@
+{
+  "camposObrigatorios": [
+    { "campo": "Nome", "seletor": "#firstname-error" },
+    { "campo": "Sobrenome", "seletor": "#lastname-error" },
+    { "campo": "E-mail", "seletor": "#email_address-error" },
+    { "campo": "Senha", "seletor": "#password-error" },
+    { "campo": "Confirmar Senha", "seletor": "#password-confirmation-error" },
+    { "campo": "CPF/CNPJ", "seletor": "#taxvat-error" },
+    { "campo": "Celular", "seletor": "#custom_cellphone-error" }
+  ]
+}

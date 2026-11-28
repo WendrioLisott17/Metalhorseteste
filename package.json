@@ -6,7 +6,8 @@
     "cy:open": "cypress open",
     "test": "cypress run",
     "test:chrome": "cypress run --browser chrome",
-    "test:wendrio": "cypress run --spec \"cypress/e2e/busca.cy.js,cypress/e2e/catalogo.cy.js\""
+    "test:wendrio": "cypress run --spec \"cypress/e2e/busca.cy.js,cypress/e2e/catalogo.cy.js\"",
+    "test:vinicius": "cypress run --spec \"cypress/e2e/carrinho.cy.js,cypress/e2e/cadastro.cy.js\""
   },
   "keywords": [],
   "author": "",
